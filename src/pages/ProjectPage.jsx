@@ -77,7 +77,10 @@ function ProjectPage() {
     }, [activeImage, closeLightbox, showImage])
 
     useEffect(() => {
-        window.scrollTo({ top: 0, behavior: 'instant' })
+        window.scrollTo({
+            top: 0,
+            behavior: 'auto',
+        })
     }, [slug])
 
     if (!project) {
@@ -373,12 +376,6 @@ function ProjectPage() {
 
                 </div>
             )}
-
-            {/* ChatNation interactive screen explorer */}
-
-            {isChatNation && <ChatNationShowcase />}
-
-            {/* Visual archive for other projects */}
 
             {/* ChatNation interactive screen explorer */}
             {isChatNation && <ChatNationShowcase />}

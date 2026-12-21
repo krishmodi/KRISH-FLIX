@@ -1,13 +1,48 @@
 
 export const projects = [
     {
+        id: 'orbit',
+        title: 'ORBIT',
+        subtitle: 'EVERY LAUNCH. IN SYNC.',
+        category: 'PRODUCT DESIGN',
+        type: 'SAAS ORIGINAL',
+        season: '01',
+        episode: '01',
+        year: '2026',
+        role: 'PRODUCT & UI/UX DESIGN',
+        description:
+            'A product launch management platform concept designed to help teams plan milestones, manage dependencies, track launch readiness and collaborate from one workspace.',
+        image: '/images/posters/orbit.webp',
+        screenshots: [
+            '/images/projects/orbit/landing-page.webp',
+            '/images/projects/orbit/dashboard.webp',
+            '/images/projects/orbit/planning.webp',
+            '/images/projects/orbit/dependencies.webp',
+            '/images/projects/orbit/readiness.webp',
+            '/images/projects/orbit/collaboration.webp',
+            '/images/projects/orbit/pricing.webp',
+        ],
+        theme: 'orbit',
+        accent: '#7560D9',
+        featured: true,
+        services: [
+            'Product Design',
+            'UX Design',
+            'UI Design',
+            'Web Design',
+            'Dashboard Design',
+        ],
+        href: '/projects/orbit',
+    },
+
+    {
         id: 'chatnation',
         title: 'CHATNATION',
         subtitle: 'A BETTER WAY TO CONNECT',
         category: 'PRODUCT DESIGN',
         type: 'PRODUCT ORIGINAL',
         season: '01',
-        episode: '01',
+        episode: '02',
         year: '2025-26',
         role: 'UI/UX DESIGN',
         description:
@@ -34,7 +69,7 @@ export const projects = [
         category: 'UI/UX DESIGN',
         type: 'CONCEPT COLLECTION',
         season: '01',
-        episode: '02',
+        episode: '03',
         year: '2025-26',
         role: 'UI/UX DESIGN',
         description:
@@ -59,7 +94,7 @@ export const projects = [
         category: 'BRAND IDENTITY',
         type: 'BRAND ORIGINAL',
         season: '01',
-        episode: '03',
+        episode: '04',
         year: '2026',
         role: 'BRANDING & GRAPHIC DESIGN',
         description:
@@ -84,7 +119,7 @@ export const projects = [
         category: 'EVENT BRANDING',
         type: 'CREATIVE COLLECTION',
         season: '01',
-        episode: '04',
+        episode: '05',
         year: '2026',
         role: 'GRAPHIC DESIGN',
         description:
@@ -105,6 +140,7 @@ export const projects = [
 
 export const projectOrder = {
     recruiter: [
+        'orbit',
         'chatnation',
         'saas',
         'film-studio',
@@ -114,11 +150,13 @@ export const projectOrder = {
     client: [
         'film-studio',
         'navratri',
+        'orbit',
         'saas',
         'chatnation',
     ],
 
     designer: [
+        'orbit',
         'chatnation',
         'saas',
         'film-studio',

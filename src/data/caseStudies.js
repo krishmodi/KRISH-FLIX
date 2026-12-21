@@ -1,5 +1,102 @@
 
 export const caseStudies = {
+
+
+    orbit: {
+        label: 'SAAS PRODUCT DESIGN CASE STUDY',
+
+        introduction:
+            'ORBIT is a product launch management platform concept designed to bring planning, team coordination and launch visibility into one connected workspace. The experience combines a marketing website with a dashboard that helps teams understand what needs to happen before a launch.',
+
+        overview: {
+            title: 'Every launch. In sync.',
+            description:
+                'The concept explores how teams can coordinate product launches without relying on disconnected tools and scattered updates. ORBIT brings milestones, dependencies, readiness and collaboration into a single product experience.',
+        },
+
+        challenge: {
+            title: 'Making launches easier to manage',
+            description:
+                'Design a digital workspace that helps teams understand launch progress, coordinate responsibilities and keep important information visible.',
+            points: [
+                'Bring launch planning and milestone tracking into one workspace.',
+                'Make dependencies between tasks easier to understand.',
+                'Present launch readiness through clear visual indicators.',
+                'Support collaboration across different team functions.',
+                'Explain the product clearly through a focused marketing website.',
+            ],
+        },
+
+        approach: {
+            title: 'Clarity at every stage of the launch.',
+            description:
+                'The design connects a product marketing website with a dashboard experience. The website introduces the platform, its features and pricing, while the product interface focuses on planning, dependencies, readiness and team collaboration.',
+            note:
+                'This case study describes the design concept and interface shown in the project. Research findings, usability testing and business outcomes can be added when supporting records are available.',
+        },
+
+        process: [
+            {
+                number: '01',
+                title: 'DISCOVER',
+                description:
+                    'Explore the product launch workflow and identify the information teams need to coordinate their work.',
+            },
+            {
+                number: '02',
+                title: 'STRUCTURE',
+                description:
+                    'Organise the product experience into planning, dependencies, readiness and collaboration.',
+            },
+            {
+                number: '03',
+                title: 'DESIGN',
+                description:
+                    'Develop the marketing website, dashboard layouts, interface components and visual language.',
+            },
+            {
+                number: '04',
+                title: 'REFINE',
+                description:
+                    'Bring the screens together into a consistent experience with clear hierarchy and visual communication.',
+            },
+        ],
+
+        decisions: [
+            {
+                title: 'One connected workspace',
+                description:
+                    'Present launch information in one central environment instead of separating important workflows across unrelated views.',
+            },
+            {
+                title: 'Visible progress',
+                description:
+                    'Use timelines, progress indicators and status labels to make launch activity easier to scan.',
+            },
+            {
+                title: 'Clear dependencies',
+                description:
+                    'Represent relationships between tasks so teams can understand how work connects.',
+            },
+            {
+                title: 'Consistent visual language',
+                description:
+                    'Use a restrained palette, clear typography, structured spacing and reusable interface patterns.',
+            },
+        ],
+
+        galleryTitle: 'Inside the ORBIT experience',
+
+        galleryDescription:
+            'Explore the marketing website, launch dashboard, planning timeline, dependency views, readiness indicators and collaboration interface.',
+
+        reflection: {
+            title: 'Better visibility creates better coordination.',
+            description:
+                'ORBIT was an opportunity to explore a SaaS product across both its marketing presence and core application. The project brings together website design, dashboard structure and information hierarchy to communicate a complex workflow through a clear interface.',
+        },
+    },
+
     chatnation: {
         label: 'PRODUCT DESIGN CASE STUDY',
         introduction:
@@ -347,4 +444,5 @@ export const caseStudies = {
                 'This project explores how event branding and presentation design can work together to communicate a cultural celebration and its sponsorship opportunities.'
         }
     }
+
 }

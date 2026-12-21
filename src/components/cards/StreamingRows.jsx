@@ -16,14 +16,14 @@ const collections = {
             title: 'FEATURED WORK',
             description: 'A closer look at the thinking behind the pixels.',
             mood: 'THE PROFESSIONAL CUT',
-            projectIds: ['chatnation', 'saas', 'film-studio', 'navratri']
+            projectIds: ['orbit', 'chatnation', 'saas', 'film-studio', 'navratri']
         },
         {
             id: 'product',
             title: 'PRODUCT & INTERFACE STORIES',
             description: 'Where usability meets thoughtful visual design.',
             mood: 'SOLVING THE PUZZLE',
-            projectIds: ['chatnation', 'saas']
+            projectIds: ['orbit', 'chatnation', 'saas']
         },
         {
             id: 'visual',
@@ -47,14 +47,14 @@ const collections = {
             title: 'DIGITAL EXPERIENCES',
             description: 'Turning complicated digital journeys into clearer experiences.',
             mood: 'BUILT WITH PURPOSE',
-            projectIds: ['chatnation', 'saas']
+            projectIds: ['orbit', 'chatnation', 'saas']
         },
         {
             id: 'featured',
             title: 'A LITTLE BIT OF EVERYTHING',
             description: 'Different creative challenges. Different ways to make them matter.',
             mood: 'THE CREATIVE COLLECTION',
-            projectIds: ['chatnation', 'film-studio', 'saas', 'navratri']
+            projectIds: ['orbit', 'chatnation', 'saas', 'film-studio', 'navratri']
         }
     ],
 
@@ -71,14 +71,14 @@ const collections = {
             title: 'DIGITAL EXPERIMENTS',
             description: 'Interfaces, structures and ideas that deserve a closer look.',
             mood: 'PIXELS WITH A PURPOSE',
-            projectIds: ['chatnation', 'saas']
+            projectIds: ['orbit', 'chatnation', 'saas']
         },
         {
             id: 'featured',
             title: 'THE COMPLETE COLLECTION',
             description: 'Four projects. Different genres. One creative obsession.',
             mood: 'NO SPOILERS',
-            projectIds: ['chatnation', 'saas', 'film-studio', 'navratri']
+            projectIds: ['orbit', 'chatnation', 'saas', 'film-studio', 'navratri']
         }
     ]
 }
