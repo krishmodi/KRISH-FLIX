@@ -35,6 +35,109 @@ export const projects = [
         href: '/projects/orbit',
     },
 
+
+    {
+        id: 'vaynex',
+        title: 'VAYNEX',
+        subtitle: 'SIMPLIFYING THE COMPLEXITY OF MODERN PROPRIETARY TRADING.',
+        category: 'PRODUCT DESIGN',
+        type: 'FINTECH ORIGINAL',
+        season: '01',
+        episode: '02',
+        year: '2026',
+        role: 'PRODUCT DESIGN',
+
+        description:
+            'A conceptual multi-asset proprietary trading ecosystem designed to connect trader account management, market activity, performance analytics, risk monitoring and firm operations into one unified experience.',
+
+        image: '/images/posters/vaynex.png',
+
+        screenshots: [
+            '/images/projects/vaynex/Dashboard.png',
+            '/images/projects/vaynex/Analytics.png',
+            '/images/projects/vaynex/Markets.png',
+            '/images/projects/vaynex/Programs.png',
+            '/images/projects/vaynex/Wallet.png',
+        ],
+
+        theme: 'vaynex',
+        accent: '#648BFF',
+        featured: true,
+
+        services: [
+            'Product Discovery',
+            'UX Research',
+            'Information Architecture',
+            'User Journey Mapping',
+            'UI/UX Design',
+            'Responsive Design',
+            'Design Systems',
+            'Interactive Prototyping',
+        ],
+
+        href: '/projects/vaynex',
+    },
+
+
+
+    {
+        id: 'farm-admin',
+        title: 'FARM',
+        subtitle: 'CONTROL EVERY OPERATION.',
+        category: 'PRODUCT DESIGN',
+        type: 'SAAS PLATFORM',
+        season: '01',
+        episode: '03',
+        year: '2025-26',
+        role: 'UI/UX DESIGN',
+        description:
+            'A secure betting management admin platform designed to bring user administration, access control, event management and operational visibility into one interface.',
+
+        // Confirm that this poster file exists in public/images/posters.
+        image: '/images/posters/farm-admin.png',
+
+        screenshots: [
+            '/images/projects/farm-admin/Login.png',
+            '/images/projects/farm-admin/Users.png',
+            '/images/projects/farm-admin/Users%20Edit%20checkbox.png',
+            '/images/projects/farm-admin/Users%20MAR.png',
+            '/images/projects/farm-admin/Users%20RUP.png',
+
+            '/images/projects/farm-admin/Access%20Profile.png',
+            '/images/projects/farm-admin/Access%20Profile-1.png',
+            '/images/projects/farm-admin/Access%20Profile-2.png',
+
+            '/images/projects/farm-admin/Event%20Control%20Center.png',
+            '/images/projects/farm-admin/Event%20Control%20Center-1.png',
+
+            '/images/projects/farm-admin/Custom%20_%20Custom%20Competition.png',
+            '/images/projects/farm-admin/Custom%20_%20Custom%20Competition%20_%20Add%20Event.png',
+
+            '/images/projects/farm-admin/Event%20Management%20_%20Master%20Template.png',
+            '/images/projects/farm-admin/Event%20Management%20_%20Today%27s%20Expiry%20_%20Market.png',
+
+            '/images/projects/farm-admin/Settings%20_%20Banner%20_%20Befor%20Login.png',
+            '/images/projects/farm-admin/Settings%20_%20Marquee%20_%20Overview.png',
+        ],
+
+        theme: 'saas',
+        accent: '#2864E8',
+        featured: true,
+
+        services: [
+            'Product Design',
+            'UI/UX Design',
+            'Admin Dashboard',
+            'User Management',
+            'Access Control',
+            'Event Management',
+            'Interface Design',
+        ],
+
+        href: '/projects/farm-admin',
+    },
+
+
     {
         id: 'chatnation',
         title: 'CHATNATION',
@@ -42,7 +145,7 @@ export const projects = [
         category: 'PRODUCT DESIGN',
         type: 'PRODUCT ORIGINAL',
         season: '01',
-        episode: '02',
+        episode: '04',
         year: '2025-26',
         role: 'UI/UX DESIGN',
         description:
@@ -69,7 +172,7 @@ export const projects = [
         category: 'UI/UX DESIGN',
         type: 'CONCEPT COLLECTION',
         season: '01',
-        episode: '03',
+        episode: '05',
         year: '2025-26',
         role: 'UI/UX DESIGN',
         description:
@@ -94,7 +197,7 @@ export const projects = [
         category: 'BRAND IDENTITY',
         type: 'BRAND ORIGINAL',
         season: '01',
-        episode: '04',
+        episode: '06',
         year: '2026',
         role: 'BRANDING & GRAPHIC DESIGN',
         description:
@@ -119,7 +222,7 @@ export const projects = [
         category: 'EVENT BRANDING',
         type: 'CREATIVE COLLECTION',
         season: '01',
-        episode: '05',
+        episode: '07',
         year: '2026',
         role: 'GRAPHIC DESIGN',
         description:
@@ -141,6 +244,8 @@ export const projects = [
 export const projectOrder = {
     recruiter: [
         'orbit',
+        'vaynex',
+        'farm-admin',
         'chatnation',
         'saas',
         'film-studio',
@@ -151,12 +256,16 @@ export const projectOrder = {
         'film-studio',
         'navratri',
         'orbit',
+        'vaynex',
+        'farm-admin',
         'saas',
         'chatnation',
     ],
 
     designer: [
         'orbit',
+        'vaynex',
+        'farm-admin',
         'chatnation',
         'saas',
         'film-studio',

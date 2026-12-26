@@ -1,6 +1,209 @@
 
 export const caseStudies = {
 
+    vaynex: {
+        introduction:
+            'VAYNEX is a conceptual multi-asset proprietary trading ecosystem designed to bring trading, funded account management, performance analytics, risk monitoring and financial operations into one unified platform. The vision is to create a seamless financial technology experience where traders can manage their trading journey without navigating disconnected platforms or fragmented financial information.',
+
+        overview: {
+            title: 'Simplifying modern proprietary trading.',
+            description:
+                'Designed around a mobile-first approach with a responsive desktop experience, VAYNEX connects Forex, Stocks, Cryptocurrency and Futures through a consistent interface. The concept also introduces a dedicated operational environment for trading firms to manage evaluations, monitor account health, oversee risk exposure and process payouts.',
+        },
+
+        challenge: {
+            title: 'Making complexity easier to navigate',
+            description:
+                'The challenge was to organize multiple financial workflows into a connected product experience without overwhelming traders or firm operators.',
+
+            points: [
+                'Fragmented user experience across account management, performance and financial activities.',
+                'Information overload caused by dense financial metrics, charts and account information.',
+                'Unclear risk communication around drawdown limits, daily loss allowances and restrictions.',
+                'Complicated evaluation workflows involving challenge stages, targets and trading requirements.',
+                'Inconsistent multi-asset experiences across Forex, Stocks, Cryptocurrency and Futures.',
+                'Operational complexity for firms managing traders, accounts, risk and payouts.',
+            ],
+        },
+
+        approach: {
+            title: 'One connected financial ecosystem',
+            description:
+                'I structured VAYNEX around three interconnected product environments, each designed for a different user context while following a shared design language and account data structure.',
+
+            note:
+                'The design direction prioritizes clear information hierarchy, understandable financial indicators, responsive layouts and consistent interaction patterns. The trader experience follows a mobile-first philosophy, while trading and firm operations accommodate desktop-oriented workflows.',
+        },
+
+        process: [
+            {
+                number: '01',
+                title: 'Product discovery',
+                description:
+                    'Explored the proprietary trading ecosystem, its users, financial workflows and the relationships between traders and trading firms.',
+            },
+            {
+                number: '02',
+                title: 'UX exploration',
+                description:
+                    'Identified navigation challenges, information overload, risk communication issues and opportunities to simplify evaluation journeys.',
+            },
+            {
+                number: '03',
+                title: 'Product architecture',
+                description:
+                    'Organized the product into the Trader Application, Trading Workspace and Firm Operations Dashboard.',
+            },
+            {
+                number: '04',
+                title: 'Interface design',
+                description:
+                    'Developed a consistent fintech interface language with structured dashboards, financial cards, market information and performance visualizations.',
+            },
+            {
+                number: '05',
+                title: 'Responsive experience',
+                description:
+                    'Established a mobile-first design direction for account management alongside desktop-friendly trading and operational environments.',
+            },
+        ],
+
+        decisions: [
+            {
+                title: 'Information hierarchy',
+                description:
+                    'Prioritized important account information, performance indicators and actionable financial data to make complex dashboards easier to scan.',
+            },
+            {
+                title: 'Risk transparency',
+                description:
+                    'Designed risk information around clearly communicated limits, utilization and remaining allowances rather than isolated percentages.',
+            },
+            {
+                title: 'Connected architecture',
+                description:
+                    'Separated trader, trading and firm operations into distinct environments while maintaining a consistent product experience.',
+            },
+            {
+                title: 'Consistent design language',
+                description:
+                    'Used reusable interface patterns and shared visual principles to create consistency across different product environments.',
+            },
+        ],
+
+        reflection: {
+            title: 'Make complex trading operations feel simple.',
+            description:
+                'VAYNEX explores how a connected product ecosystem can make sophisticated financial workflows more understandable. The concept brings together trading, account management, analytics, risk visibility and operational workflows under one coherent design direction.',
+        },
+
+        galleryTitle: 'Inside the VAYNEX ecosystem',
+
+        galleryDescription:
+            'A selection of desktop trader portal screens covering account overview, market monitoring, trading programs, performance analytics and wallet management.',
+    },
+
+    'farm-admin': {
+        label: 'SAAS ADMIN PLATFORM CASE STUDY',
+
+        introduction:
+            'FARM is an administrative platform for betting operations, designed around secure access and structured management workflows. The interface brings user administration, access profiles and event-related navigation into a central workspace.',
+
+        overview: {
+            title: 'One workspace. Complete operational visibility.',
+            description:
+                'The project explores an admin experience where operators can navigate management modules, review user information, understand account statuses and access key administrative actions through a structured dashboard.',
+        },
+
+        challenge: {
+            title: 'Making complex administration easier to navigate',
+            description:
+                'Design an administrative interface that presents detailed operational information in a clear, organised and accessible way.',
+
+            points: [
+                'Create a clear and focused login experience.',
+                'Present user information in a structured data table.',
+                'Make account status and user categories easy to identify.',
+                'Organise administrative modules through consistent navigation.',
+                'Provide clear visual access to common user-management actions.',
+            ],
+        },
+
+        approach: {
+            title: 'Structure, visibility and control.',
+            description:
+                'The interface combines a dedicated login screen with a dashboard-led administrative experience. The dashboard uses navigation, summary cards, search, status indicators and structured tables to support information scanning and user management.',
+
+            note:
+                'This case study presents the interface shown in the available project screens. Additional workflow details, user research, usability testing and implementation outcomes can be added when supporting project material is available.',
+        },
+
+        process: [
+            {
+                number: '01',
+                title: 'UNDERSTAND',
+                description:
+                    'Explore the administrative interface requirements and the information operators need to access.',
+            },
+            {
+                number: '02',
+                title: 'STRUCTURE',
+                description:
+                    'Organise navigation, user information, status indicators and administrative actions into a clear hierarchy.',
+            },
+            {
+                number: '03',
+                title: 'DESIGN',
+                description:
+                    'Develop the login experience, dashboard layout, summary cards, data table and interface components.',
+            },
+            {
+                number: '04',
+                title: 'REFINE',
+                description:
+                    'Improve visual consistency, spacing, readability and the presentation of important information.',
+            },
+        ],
+
+        decisions: [
+            {
+                title: 'Clear dashboard hierarchy',
+                description:
+                    'Use a structured layout to separate navigation, page context, summary information and detailed records.',
+            },
+            {
+                title: 'Scannable data tables',
+                description:
+                    'Organise user information into aligned columns with clear labels and consistent row spacing.',
+            },
+            {
+                title: 'Visual status indicators',
+                description:
+                    'Use distinct status treatments to make account states and user categories easier to recognise.',
+            },
+            {
+                title: 'Consistent action patterns',
+                description:
+                    'Keep common administrative actions visually grouped and easy to locate.',
+            },
+            {
+                title: 'Focused authentication',
+                description:
+                    'Give the login screen a clear visual hierarchy, with dedicated username, password and verification areas.',
+            },
+        ],
+
+        galleryTitle: 'Inside the FARM platform',
+
+        galleryDescription:
+            'A closer look at the authentication experience and user-management dashboard.',
+
+        reflection: {
+            title: 'Better structure. Clearer administration.',
+            description:
+                'This project explores the design of a detailed administrative interface, balancing information density with visual clarity. It brings together authentication, dashboard navigation, user records and status communication in a consistent product experience.',
+        },
+    },
 
     orbit: {
         label: 'SAAS PRODUCT DESIGN CASE STUDY',
@@ -444,5 +647,6 @@ export const caseStudies = {
                 'This project explores how event branding and presentation design can work together to communicate a cultural celebration and its sponsorship opportunities.'
         }
     }
+
 
 }
